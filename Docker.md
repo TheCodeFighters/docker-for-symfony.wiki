@@ -26,9 +26,3 @@ $ docker-compose exec db mysql -u root -p # Connect to MySQL command line
 ```sh
 $ docker-compose exec redis redis-cli # Enter Redis Cli
 ```
-
----
-
-## Put the stack on steroids!
-- [PHPMyAdmin](https://github.com/carlosas/full-docker-for-symfony-3/wiki/PHPMyAdmin)
-- RabbitMQ
