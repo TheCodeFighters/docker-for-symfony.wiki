@@ -1,11 +1,3 @@
-# Full Docker for Symfony 3
-
-![stack structure](https://github.com/carlosas/full-docker-for-symfony-3/blob/master/doc/schema.png)
-
-:rocket: Setup instructions in the [main readme](https://github.com/carlosas/full-docker-for-symfony-3/blob/master/README.md).
-
----
-
 ## Useful commands
 
 - Docker commands
